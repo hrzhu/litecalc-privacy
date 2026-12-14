@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>《轻算》隐私声明</title>
+  <style>
+    :root {
+      --bg: #f7f8fa;
+      --card: #ffffff;
+      --text: #1f2329;
+      --muted: #646a73;
+      --accent: #0a59f7;
+      --border: #e5e6eb;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #121212;
+        --card: #1e1e1e;
+        --text: #f2f3f5;
+        --muted: #a6a9b0;
+        --accent: #5291ff;
+        --border: #2e2e32;
+      }
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "HarmonyOS Sans SC", -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+      padding: 20px 16px 48px;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 22px;
+    }
+    h1 {
+      font-size: 22px;
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+    .meta {
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 24px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+    h2 {
+      font-size: 16px;
+      font-weight: 600;
+      margin: 22px 0 8px;
+      color: var(--text);
+    }
+    p, li {
+      font-size: 14.5px;
+      color: var(--text);
+      margin-bottom: 10px;
+    }
+    ul {
+      padding-left: 20px;
+      margin-bottom: 12px;
+    }
+    .highlight {
+      background: rgba(10, 89, 247, 0.08);
+      border-left: 3px solid var(--accent);
+      padding: 12px 14px;
+      border-radius: 0 8px 8px 0;
+      font-size: 14px;
+      margin: 14px 0;
+    }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      word-break: break-all;
+    }
+    footer {
+      margin-top: 28px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <h1>《轻算》隐私声明</h1>
+    <p class="meta">应用名称：轻算（LiteCalc） · 更新日期：2026 年 12 月 13 日</p>
+
+    <p>「轻算」（以下简称“本应用”）是一款纯本地运行的计算器与硬件加密隐私存储工具。我们高度重视您的个人隐私与数据安全，特向您说明本应用的数据处理方式：</p>
+
+    <div class="highlight">
+      <strong>核心承诺：</strong>本应用全程零网络运行，不连接任何远程服务器，不收集、不存储、不上传您的任何个人信息或文件内容。
+    </div>
+
+    <h2>1. 零网络与无数据收集</h2>
+    <ul>
+      <li>本应用不申请网络访问权限，不包含任何云端同步、账号登录或数据上报功能。</li>
+      <li>本应用不收集您的设备标识符、位置信息、计算历史或加密文件列表，也不集成任何第三方统计、分析或广告 SDK。</li>
+    </ul>
+
+    <h2>2. 本地加密存储与数据安全</h2>
+    <ul>
+      <li>您主动导入的图片、视频、文档及设置的密码哈希均仅保存在您设备的本地应用沙箱内，并通过鸿蒙系统硬件级密钥管理服务（HUKS）进行加密保护。</li>
+      <li>您导出的加密备份文件（<code>.vaultbak</code>）由您自行设置的独立口令加密，并由您自主选择本地保存位置，本应用不会留存备份副本或口令。</li>
+      <li><strong>重要提示：</strong>因所有密钥与密文均仅存于您的本地设备，卸载本应用、清除应用数据或遗忘密码将导致本地加密数据永久无法恢复，开发者无法为您找回密码或数据。</li>
+    </ul>
+
+    <h2>3. 系统权限使用说明</h2>
+    <ul>
+      <li><strong>生物识别权限：</strong>仅在您主动开启“生物识别解锁”开关后，用于调用系统本地指纹或人脸验证以快捷解锁私密空间。生物特征数据完全由系统安全模块处理，本应用无法获取。</li>
+      <li><strong>媒体与文件访问：</strong>本应用通过鸿蒙系统安全选择器（PhotoViewPicker / DocumentViewPicker）按需读取您单次勾选的文件，不申请全局相册或外部存储读写权限。</li>
+    </ul>
+
+    <h2>4. 隐私声明的更新</h2>
+    <p>随着应用功能演进，我们可能会适时修订本隐私声明。更新后的内容将直接发布于本页面并更新顶部日期。</p>
+
+    <h2>5. 联系我们</h2>
+    <p>如您对本隐私声明或应用安全有任何疑问与建议，请通过邮件联系开发者：<a href="mailto:your-email@example.com">your-email@example.com</a>（请替换为你的真实邮箱）。</p>
+
+    <footer>© 2026 轻算（LiteCalc） · 纯本地隐私保护</footer>
+  </main>
+</body>
+</html>
